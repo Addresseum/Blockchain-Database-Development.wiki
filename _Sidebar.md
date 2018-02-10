@@ -8,8 +8,8 @@ Ver . Code Name . Release
 
 1.5 ..... Sovereign .......... TBA
 
-2.0 ..... Excelsior ....... TBA
+2.0 ..... Excelsior .......... TBA
 
-2.5 ..... Intrepid ........ TBA
+2.5 ..... Intrepid ............ TBA
 
 3.0 ..... Prometheus ...... TBA
