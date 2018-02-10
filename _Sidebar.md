@@ -1,5 +1,3 @@
-
-
 Version . Code Name .. Release 
 
 0.0 ........... Enterprise ......... Q2 2018
