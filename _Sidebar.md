@@ -1,4 +1,4 @@
-Version	  Code name	Release date
+Version	  Name	Release 
 
 0	  Enterprise      Q2 2018
 
