@@ -4,7 +4,7 @@ Ver . Code Name . Release
 
 0.5 ..... Antares .............. Q4 2018
 
-1.0 ..... Constellation .... 2019
+1.0 ..... Constellation ... 2019
 
 1.5 ..... Sovereign .......... TBA
 
